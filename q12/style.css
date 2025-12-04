@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: azure;
+}
+
+button {
+    padding: 8px 12px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+#container {
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    min-height: 50px;
+}
